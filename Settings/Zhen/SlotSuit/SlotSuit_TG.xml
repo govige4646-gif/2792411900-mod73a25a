@@ -1,0 +1,227 @@
+﻿<Defs><List>
+	<Def Name="SlotSuit_TG_1" DisplayName="日奇" Base="0">
+		<Conditions>
+			<li A="TG_1" B="TG_1" Count="2" />
+			<li A="TG_4" B="TG_4" Count="2" />
+			<li A="TG_5" B="TG_5" Count="2" />
+		</Conditions>
+		<SuitEffect>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>术法能力额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>MagicPowerAddv</TypeExtra>
+				<fParam1>12</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>阵法效率额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>ReduceCostAddv</TypeExtra>
+				<fParam1>32</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>阵法灵机上限额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>NpcZhenPointAddv</TypeExtra>
+				<fParam1>1</fParam1>
+			</li>
+		</SuitEffect>
+	</Def>
+	
+	<Def Name="SlotSuit_TG_2" DisplayName="月奇" Base="0">
+		<Conditions>
+			<li A="TG_2" B="TG_2" Count="2" />
+			<li A="TG_6" B="TG_6" Count="2" />
+			<li A="TG_7" B="TG_7" Count="2" />
+		</Conditions>
+		<SuitEffect>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>护御能力额外提高</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>SheildAddv</TypeExtra>
+				<fParam1>12</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>运转能力额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>SkillCooldownAddv</TypeExtra>
+				<fParam1>32</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>阵法灵机上限额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>NpcZhenPointAddv</TypeExtra>
+				<fParam1>1</fParam1>
+			</li>
+		</SuitEffect>
+	</Def>
+	
+	<Def Name="SlotSuit_TG_3" DisplayName="星奇" Base="0">
+		<Conditions>
+			<li A="TG_3" B="TG_3" Count="2" />
+			<li A="TG_8" B="TG_8" Count="2" />
+			<li A="TG_9" B="TG_9" Count="2" />
+		</Conditions>
+		<SuitEffect>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>御器能力额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>FabaoAtkPowerAddv</TypeExtra>
+				<fParam1>12</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>稳定度额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>StabilityAddv</TypeExtra>
+				<fParam1>32</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>阵法灵机上限额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>NpcZhenPointAddv</TypeExtra>
+				<fParam1>1</fParam1>
+			</li>
+		</SuitEffect>
+	</Def>
+	<Def Name="SlotSuit_TG_4" DisplayName="纯阳" Base="0">
+		<Conditions>
+			<li A="TG_1" B="TG_1" Count="12" />
+		</Conditions>
+		<SuitEffect>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>术法能力额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>MagicPowerAddv</TypeExtra>
+				<fParam1>16</fParam1>
+			</li>
+		</SuitEffect>
+	</Def>
+	<Def Name="SlotSuit_TG_5" DisplayName="至阴" Base="0">
+		<Conditions>
+			<li A="TG_2" B="TG_2" Count="12" />
+		</Conditions>
+		<SuitEffect>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>御器能力额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>FabaoAtkPowerAddv</TypeExtra>
+				<fParam1>16</fParam1>
+			</li>
+		</SuitEffect>
+	</Def>
+	<Def Name="SlotSuit_TG_6" DisplayName="芒星" Base="0">
+		<Conditions>
+			<li A="TG_3" B="TG_3" Count="12" />
+		</Conditions>
+		<SuitEffect>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>护御能力额外提高</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>SheildAddv</TypeExtra>
+				<fParam1>16</fParam1>
+			</li>
+		</SuitEffect>
+	</Def>
+	
+	
+	<Def Name="SlotSuit_BG_1" DisplayName="万象" Base="0">
+		<Conditions>
+			<li A="BG_7" B="BG_7" Count="12" />
+		</Conditions>
+		<SuitEffect>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>阵法灵机上限额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>NpcZhenPointAddv</TypeExtra>
+				<fParam1>3</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>稳定度额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>StabilityAddv</TypeExtra>
+				<fParam1>24</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>阵法效率额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>ReduceCostAddv</TypeExtra>
+				<fParam1>54</fParam1>
+			</li>
+		</SuitEffect>
+	</Def>
+	
+	<Def Name="SlotSuit_BG_2" DisplayName="阳爻" Base="0">
+		<Conditions>
+			<li A="BG_4" B="BG_4" Count="2" />
+			<li A="BG_5" B="BG_5" Count="2" />
+			<li A="BG_6" B="BG_6" Count="2" />
+		</Conditions>
+		<SuitEffect>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>术法能力额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>MagicPowerAddv</TypeExtra>
+				<fParam1>32</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>御器能力额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>FabaoAtkPowerAddv</TypeExtra>
+				<fParam1>16</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>运转能力额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>SkillCooldownAddv</TypeExtra>
+				<fParam1>16</fParam1>
+			</li>
+		</SuitEffect>
+	</Def>
+	<Def Name="SlotSuit_BG_3" DisplayName="阴爻" Base="0">
+		<Conditions>
+			<li A="BG_1" B="BG_1" Count="2" />
+			<li A="BG_2" B="BG_2" Count="2" />
+			<li A="BG_3" B="BG_3" Count="2" />
+		</Conditions>
+		<SuitEffect>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>稳定度额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>StabilityAddv</TypeExtra>
+				<fParam1>16</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>阵法效率额外增加</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>ReduceCostAddv</TypeExtra>
+				<fParam1>16</fParam1>
+			</li>
+			<li>
+				<DisplayName></DisplayName>
+				<Description>护御能力额外提高</Description>
+				<SuitType>AddZhenProperty</SuitType>
+				<TypeExtra>SheildAddv</TypeExtra>
+				<fParam1>32</fParam1>
+			</li>
+		</SuitEffect>
+	</Def>
+</List></Defs>

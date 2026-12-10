@@ -1,0 +1,42 @@
+<FightSkills><List>
+	
+	<Skill Name="FightSkill_Zhen_ReStability">
+		<DisplayName>万象周天</DisplayName>
+		<Tip>弱引天地万象流转于此阵中，可少量恢复灵力值和阵法的稳定度</Tip>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Script</Kind>
+		<ClassName>zhen_addstability_r</ClassName>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1</SingTime>
+		<LingCost>-10000</LingCost>
+		<SingAni>LJjineng10</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>4</Value>
+		<Value2>8</Value2>
+		<TargetCamp>Friendly</TargetCamp>
+		<Icon>res/Sprs/ui/icon_fashuzengqiang01</Icon>
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>48</HitEffect>
+	</Skill>
+	
+	<Skill Name="FightSkill_Zhen_RevealZhen">
+		<DisplayName>神机妙算</DisplayName>
+		<Tip>凭借渊博的阵法见解，可识破对方阵法的破绽，暴露其阵眼</Tip>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Script</Kind>
+		<ClassName>zhen_revealzhen</ClassName>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.25</SingTime>
+		<LingCost>0</LingCost>
+		<SingAni>shentong3</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>1500</Value>
+		<Value2>15</Value2>
+		<TargetCamp>Enemy</TargetCamp>
+		<Icon>res/Sprs/ui/icon_hudunzengqiang01</Icon>
+		<Shape>Single</Shape>
+		<SelectType>Zhen</SelectType>
+		<HitEffect>48</HitEffect>
+	</Skill>
+</List></FightSkills>

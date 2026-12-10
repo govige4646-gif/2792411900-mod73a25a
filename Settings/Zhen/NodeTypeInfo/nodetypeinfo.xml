@@ -1,0 +1,37 @@
+﻿<Defs><List>
+	<!-- Lv3 -->
+	
+	<Def Name="TG_1" DisplayName="乙">
+	</Def>
+	<Def Name="TG_2" DisplayName="丙">
+	</Def>
+	<Def Name="TG_3" DisplayName="丁">
+	</Def>
+	<Def Name="TG_4" DisplayName="戊">
+	</Def>
+	<Def Name="TG_5" DisplayName="己">
+	</Def>
+	<Def Name="TG_6" DisplayName="庚">
+	</Def>
+	<Def Name="TG_7" DisplayName="辛">
+	</Def>
+	<Def Name="TG_8" DisplayName="壬">
+	</Def>
+	<Def Name="TG_9" DisplayName="癸">
+	</Def>
+	
+	<Def Name="BG_1" DisplayName="震">
+	</Def>
+	<Def Name="BG_2" DisplayName="坎">
+	</Def>
+	<Def Name="BG_3" DisplayName="艮">
+	</Def>
+	<Def Name="BG_4" DisplayName="巽">
+	</Def>
+	<Def Name="BG_5" DisplayName="离">
+	</Def>
+	<Def Name="BG_6" DisplayName="兑">
+	</Def>
+	<Def Name="BG_7" DisplayName="爻">
+	</Def>
+</List></Defs>

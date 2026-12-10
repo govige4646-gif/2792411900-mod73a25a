@@ -1,0 +1,44 @@
+<Esotericas><List>
+
+
+	<Esoterica Name="Gossip">
+		<DisplayName>周易经传</DisplayName>
+		<Icon>res/Sprs/ui/icon_huti</Icon>
+		<StarLevel>3</StarLevel>
+		<Difficulty>12</Difficulty>
+		<Desc>群经之首，设教之书，相传为真仙孔子所撰。\n内容包括《经》和《传》两个部分，《经》主要是六十四卦和三百八十四爻，卦和爻各有说明（卦辞、爻辞），作为占卜之用；《传》包含解释卦辞和爻辞的七种文辞共十篇。\n\n少量提高阵法负荷能力， 习得阵法:八卦阵、天干六芒阵。</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>None</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]解锁 阵枢：\n  太极乾坤、天干遁甲\n\n解锁 阵眼：\n  风火泽雷水山、乙丙丁戊己庚辛壬癸[/color][/size]</EffectDesc>
+		<ZhenNodes>
+			<li>ZhenMainNode_BG</li>
+			<li>ZhenNode_BG_1</li>
+			<li>ZhenNode_BG_2</li>
+			<li>ZhenNode_BG_3</li>
+			<li>ZhenNode_BG_4</li>
+			<li>ZhenNode_BG_5</li>
+			<li>ZhenNode_BG_6</li>
+			
+			<li>ZhenMainNode_TG</li>
+			<li>ZhenNode_TG_10</li>
+			<li>ZhenNode_TG_20</li>
+			<li>ZhenNode_TG_30</li>
+			<li>ZhenNode_TG_111</li>
+			<li>ZhenNode_TG_222</li>
+			<li>ZhenNode_TG_333</li>
+			<li>ZhenNode_TG_1</li>
+			<li>ZhenNode_TG_2</li>
+			<li>ZhenNode_TG_3</li>
+			<li>ZhenNode_TG_4</li>
+			<li>ZhenNode_TG_5</li>
+			<li>ZhenNode_TG_6</li>
+			<li>ZhenNode_TG_7</li>
+			<li>ZhenNode_TG_8</li>
+			<li>ZhenNode_TG_9</li>
+		</ZhenNodes>
+		<Modifier>Zhen_ZhenEnginePower1</Modifier>
+	</Esoterica>
+
+
+</List></Esotericas>

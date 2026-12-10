@@ -1,0 +1,456 @@
+﻿<ZhenNodeDefs><List>
+	<!-- 阵枢 -->
+	
+	<Def Name="ZhenMainNode_TG" DisplayName="天干遁甲" Main="1" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>God</GongLevelNeed>
+						<DaoHangNeed>320</DaoHangNeed>
+						<SkillNeed Type="Zhen" Level="25"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>tgzhen</SuitName>
+				<V>0</V>
+			</li>
+		</Suit>
+		<SlotSuits>
+			<li>SlotSuit_TG_1</li>
+			<li>SlotSuit_TG_2</li>
+			<li>SlotSuit_TG_3</li>
+			<li>SlotSuit_TG_4</li>
+			<li>SlotSuit_TG_5</li>
+			<li>SlotSuit_TG_6</li>
+		</SlotSuits>
+		<Slot>
+			<li SlotName="TG_1" Pos="0"/>
+			<li SlotName="TG_2" Pos="4"/>
+			<li SlotName="TG_3" Pos="2"/>
+		</Slot>
+	</Def>
+	
+	<Def Name="ZhenMainNode_BG" DisplayName="太极乾坤" Main="1" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>God</GongLevelNeed>
+						<DaoHangNeed>320</DaoHangNeed>
+						<SkillNeed Type="Qi" Level="25"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>bgzhen</SuitName>
+				<V>0</V>
+			</li>
+		</Suit>
+		<SlotSuits>
+			<li>SlotSuit_BG_1</li>
+			<li>SlotSuit_BG_2</li>
+			<li>SlotSuit_BG_3</li>
+		</SlotSuits>
+		<Slot>
+			<li SlotName="BG_1" Pos="0"/>  <!-- 震 -->
+			<li SlotName="BG_2" Pos="1"/>  <!-- 坎 -->
+			<li SlotName="BG_3" Pos="2"/>  <!-- 艮 -->
+			<li SlotName="BG_4" Pos="3"/>  <!-- 巽 -->
+			<li SlotName="BG_5" Pos="4"/>  <!-- 离 -->
+			<li SlotName="BG_6" Pos="5"/>  <!-- 兑 -->
+		</Slot>
+		
+	</Def>
+	
+	<!-- 阵眼 -->
+		
+	<Def Name="ZhenNode_TG_10" DisplayName="乙奇" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Zhen" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>tgzhen</SuitName>
+				<V>1</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="TG_1" Pos="0"/>
+		</Slot>
+	</Def>
+	
+	<Def Name="ZhenNode_TG_20" DisplayName="丙奇" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Zhen" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>tgzhen</SuitName>
+				<V>2</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="TG_2" Pos="0"/>
+		</Slot>
+	</Def>
+	
+	<Def Name="ZhenNode_TG_30" DisplayName="丁奇" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Zhen" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>tgzhen</SuitName>
+				<V>3</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="TG_3" Pos="0"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_TG_111" DisplayName="聚阳" Main="0" Base="2">
+		<Lv>3</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Zhen" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>tgzhen</SuitName>
+				<V>1</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="TG_1" Pos="0"/>
+			<li SlotName="TG_1" Pos="1"/>
+			<li SlotName="TG_1" Pos="2"/>
+		</Slot>
+	</Def>
+	
+	<Def Name="ZhenNode_TG_222" DisplayName="会阴" Main="0" Base="2">
+		<Lv>3</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Zhen" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>tgzhen</SuitName>
+				<V>2</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="TG_2" Pos="0"/>
+			<li SlotName="TG_2" Pos="1"/>
+			<li SlotName="TG_2" Pos="2"/>
+		</Slot>
+	</Def>
+	
+	<Def Name="ZhenNode_TG_333" DisplayName="群星" Main="0" Base="2">
+		<Lv>3</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>250</DaoHangNeed>
+						<SkillNeed Type="Zhen" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>tgzhen</SuitName>
+				<V>3</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="TG_3" Pos="0"/>
+			<li SlotName="TG_3" Pos="1"/>
+			<li SlotName="TG_3" Pos="2"/>
+		</Slot>
+	</Def>
+	
+	<Def Name="ZhenNode_TG_1" DisplayName="乙枢" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Zhen" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>tgzhen</SuitName>
+				<V>1</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="TG_1" Pos="0"/>
+			<li SlotName="TG_4" Pos="2"/>
+			<li SlotName="TG_5" Pos="4"/>
+		</Slot>
+	</Def>
+	
+	<Def Name="ZhenNode_TG_2" DisplayName="丙枢" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Zhen" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>tgzhen</SuitName>
+				<V>2</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="TG_2" Pos="0"/>
+			<li SlotName="TG_6" Pos="2"/>
+			<li SlotName="TG_7" Pos="4"/>
+		</Slot>
+	</Def>
+	
+	<Def Name="ZhenNode_TG_3" DisplayName="丁枢" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Zhen" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>tgzhen</SuitName>
+				<V>3</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="TG_3" Pos="0"/>
+			<li SlotName="TG_8" Pos="2"/>
+			<li SlotName="TG_9" Pos="4"/>
+		</Slot>
+	</Def>
+	
+	<Def Name="ZhenNode_TG_4" DisplayName="戊仪" Main="0" Base="2">
+		<Lv>3</Lv>
+		<Slot>
+			<li SlotName="TG_4" Pos="0"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_TG_5" DisplayName="己仪" Main="0" Base="2">
+		<Lv>3</Lv>
+		<Slot>
+			<li SlotName="TG_5" Pos="0"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_TG_6" DisplayName="庚仪" Main="0" Base="2">
+		<Lv>3</Lv>
+		<Slot>
+			<li SlotName="TG_6" Pos="0"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_TG_7" DisplayName="辛仪" Main="0" Base="2">
+		<Lv>3</Lv>
+		<Slot>
+			<li SlotName="TG_7" Pos="0"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_TG_8" DisplayName="壬仪" Main="0" Base="2">
+		<Lv>3</Lv>
+		<Slot>
+			<li SlotName="TG_8" Pos="0"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_TG_9" DisplayName="癸仪" Main="0" Base="2">
+		<Lv>3</Lv>
+		<Slot>
+			<li SlotName="TG_9" Pos="0"/>
+		</Slot>
+	</Def>
+	
+	
+	<Def Name="ZhenNode_BG_1" DisplayName="雷爻" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Qi" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>bgzhen</SuitName>
+				<V>2</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="BG_1" Pos="0"/>
+			<li SlotName="BG_7" Pos="1"/>
+			<li SlotName="BG_7" Pos="3"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_BG_2" DisplayName="风爻" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Qi" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>bgzhen</SuitName>
+				<V>1</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="BG_4" Pos="0"/>
+			<li SlotName="BG_7" Pos="1"/>
+			<li SlotName="BG_7" Pos="3"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_BG_3" DisplayName="水爻" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Qi" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>bgzhen</SuitName>
+				<V>4</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="BG_2" Pos="0"/>
+			<li SlotName="BG_7" Pos="1"/>
+			<li SlotName="BG_7" Pos="3"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_BG_4" DisplayName="火爻" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Qi" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>bgzhen</SuitName>
+				<V>3</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="BG_5" Pos="0"/>
+			<li SlotName="BG_7" Pos="1"/>
+			<li SlotName="BG_7" Pos="3"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_BG_5" DisplayName="山爻" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Qi" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>bgzhen</SuitName>
+				<V>5</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="BG_3" Pos="0"/>
+			<li SlotName="BG_7" Pos="1"/>
+			<li SlotName="BG_7" Pos="3"/>
+		</Slot>
+	</Def>
+	<Def Name="ZhenNode_BG_6" DisplayName="泽爻" Main="0" Base="2">
+		<Lv>4</Lv>
+		<Suit>
+			<li>
+				<Condition>
+					<li>
+						<GongLevelNeed>Dan2</GongLevelNeed>
+						<DaoHangNeed>150</DaoHangNeed>
+						<SkillNeed Type="Qi" Level="20"/>
+						<GongKindCondition GongKind="None"/>
+						
+					</li>
+				</Condition>
+				<SuitName>bgzhen</SuitName>
+				<V>6</V>
+			</li>
+		</Suit>
+		<Slot>
+			<li SlotName="BG_6" Pos="0"/>
+			<li SlotName="BG_7" Pos="1"/>
+			<li SlotName="BG_7" Pos="3"/>
+		</Slot>
+	</Def>
+</List></ZhenNodeDefs>
